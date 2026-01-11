@@ -1,0 +1,12 @@
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
